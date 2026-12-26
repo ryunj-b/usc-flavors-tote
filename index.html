@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>USC Flavors tote</title>
+<meta name="description" content="Play with the USC Flavors tote: unfold it from its pouch, open it, and fill it with groceries.">
+<meta property="og:title" content="USC Flavors tote">
+<meta property="og:description" content="Play with the USC Flavors tote: unfold it from its pouch, open it, and fill it with groceries.">
+<meta property="og:type" content="website">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="css/style.css"></head><body>
+<canvas id="c" aria-label="A 3D artichoke-print tote bag with groceries floating around it"></canvas>
+<header><div><h1>USC Flavors tote</h1><p id="hint" aria-live="polite">Loading the bag…</p></div>
+<div><p id="count" aria-live="polite"></p><button id="empty" hidden>Empty the bag</button></div></header>
+<button class="grip off" id="g0">Unfold ↑</button>
+<button class="grip off" id="g1">Fold →</button>
+<button class="grip off" id="g2">Open ↓</button>
+<button class="grip off" id="g3">Flatten ↑</button>
+<!-- Order matters: libraries, then textures, then groceries, then the bag. -->
+<script src="js/vendor/three.js"></script>
+<script src="js/vendor/cannon.js"></script>
+<script src="js/textures.js"></script>
+<script src="js/groceries.js"></script>
+<script src="js/bag.js"></script>
+</body></html>
